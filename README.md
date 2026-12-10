@@ -170,18 +170,6 @@ Complétez le tableau suivant pour **trois constats** au minimum :
 | 2 | | | | |
 | 3 | | | | |
 
-Pour chaque constat, indiquez si l'alerte ZAP est **confirmée** par votre test manuel, **faux positif** ou **non vérifiable**. Un faux positif est une alerte signalée par l'outil qui ne correspond pas à une vulnérabilité réelle.
-
-*Questions de synthèse*
-
-- Parmi vos constats, lequel présente le risque le plus élevé pour les données des utilisateurs ? Justifiez.
-- Quelles alertes ZAP avez-vous écartées, et pourquoi ?
-- Expliquez en deux phrases à un développeur pourquoi l'authentification ne doit pas reposer uniquement sur le masquage du mot de passe à l'écran.
-
-## Restitution et bilan
-
-En fin d'activité, chaque apprenti remet sa fiche de constats. L'enseignant reprend ensuite trois points en commun : la différence entre une alerte automatique et une vulnérabilité confirmée, les risques liés aux jetons de session, et l'importance du contrôle d'accès côté serveur.
-
 ## Ressources
 
 - [Site officiel d'OWASP ZAP](https://www.zaproxy.org/)
